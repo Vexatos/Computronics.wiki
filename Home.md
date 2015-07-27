@@ -1,1 +1,1 @@
-See http://mc.shinonome.ch
+See [http://wiki.vex.tty.sh/wiki:computronics](http://wiki.vex.tty.sh/wiki:computronics)
