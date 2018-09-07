@@ -1,1 +1,1 @@
-See [http://wiki.vex.tty.sh/wiki:computronics](http://wiki.vex.tty.sh/wiki:computronics)
+See [https://wiki.vexatos.com/wiki:computronics](https://wiki.vexatos.com/wiki:computronics)
